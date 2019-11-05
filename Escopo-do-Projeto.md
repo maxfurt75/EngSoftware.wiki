@@ -5,5 +5,3 @@ Requisitos do Sistema
 * - Mapa dos pontos de ônibus;
 * - Monitoramento em tempo real do ônibus, através do sistema de GPS; 
 
-Fronteiras do Sistema:
-.
