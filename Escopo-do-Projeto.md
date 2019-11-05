@@ -6,5 +6,4 @@ Características Gerais do Sistema:
 
 Fronteiras do Sistema:
 - 
-- Android 4.0+;
-- iOS;
+- 
