@@ -5,5 +5,6 @@ Características Gerais do Sistema:
 - Monitoramento em tempo real do ônibus, através do sistema de GPS; 
 
 Fronteiras do Sistema:
+- 
 - Android 4.0+;
 - iOS;
