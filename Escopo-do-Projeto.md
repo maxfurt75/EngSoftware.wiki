@@ -1,4 +1,4 @@
-Requisitos do Sistema
+Requisitos do Sistema.
 Possibilitar:
 - Auxilio ao usuário de ônibus;
 - Recarga online;
