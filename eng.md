@@ -1,1 +1,0 @@
-Este repositório visa o desenvolvimento do projeto GoldenBus ao qual busca auxiliar o usuário do transporte público de Dourados-MS.
