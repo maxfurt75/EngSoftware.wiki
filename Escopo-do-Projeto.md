@@ -1,9 +1,2 @@
-O nosso objetivo é atender aos usuários de ônibus
-
-* Requisitos do Sistema
-* Possibilitar:
-* - Auxilio ao usuário de ônibus;
-* - Recarga online;
-* - Mapa dos pontos de ônibus;
-* - Monitoramento em tempo real do ônibus, através do sistema de GPS; 
+O nosso objetivo com o GoldenBus é atender aos usuários de ônibus da cidade de Dourados-MS, visando o aprimoramento da utilização da viação de transporte público, possibilitando-os recarregar o cartão através de pagamento online, pois muitas vezes o mesmo não dispõem de dinheiro, não conseguem recarregar no tempo em que está disponível nos lugares fixos, ou simplesmente pelo conforto e a facilidade que será disponibilizada com o software. Além disso, também mostrará o mapa dos pontos de ônibus da cidade, que vai auxiliá-lo a localizar o ponto mais próximo. Ademais, o monitoramento em tempo real por meio do sistema de GPS, para que saiba o quão próximo o ônibus está de si.
 
